@@ -1,0 +1,44 @@
+//--------Skills-------//
+Level:
+  5 Piety, via Bones -> Monks_Robe, Blessed_Greaves
+  20 Attack, via Mice Slaughter for Bones, -> Equip Steel Dagger
+
+//------Equipment--------//
+Blessed_greaves:
+   Req Piety Lvl 5
+	-> Bazaar value = 1,000 - 2,700c
+  Craft:
+    1000 Spirit Runes -> from Bone Burial
+    Leather Boots
+    1 Silver Bar
+    2 Steel Bar
+  +2 Def
+  +2 Piety
+
+Monks_Robe:
+  Req Piety Lvl 5
+
+  Burst_of_strength
+  Clarity_of_thought
+  +3 Def
+  +3 Piety
+
+amulet_of_protection:
+  Stoneskin 1% chance (1-70) to reduce incoming damage by 1
+  +5 Def
+
+  Limit_Break:
+    500 amulets
+    150c on Bazaar -> 75kc total
+
+
+
+//---------Mobs----------------//
+
+
+Kill
+Monk:
+ Drops:
+    Hammer -> 750c on Bazaar
+    Monks_Robe
+    
