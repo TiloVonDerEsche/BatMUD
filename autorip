@@ -1,0 +1,2 @@
+rip_action set take arkemile;take silver;take gold;take mithril;take anipium;take platinum;take batium;dig grave
+rip_action set take all coins;dig grave

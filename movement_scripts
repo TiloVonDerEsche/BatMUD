@@ -1,0 +1,7 @@
+command buttfarm travel e;travel s;travel nw;13 w;2 nw;4 w;2 nw;17 w;4 nw;7 w;20 n
+
+command backbutt 20 s; 7 e; 4 se; 17 e; 2 sw;4 e; 2 se; 13 e; travel se; travel s; travel w
+
+command arel travel s; travel sw; travel w; travel s; travel w;
+
+command rangguild travel s;travel sw;travel w;travel s 180;30 w;58 sw;6 s;4 w;2 sw;2 w;enter;n
